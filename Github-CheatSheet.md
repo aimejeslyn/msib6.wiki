@@ -1,51 +1,70 @@
 
 
-### 1. Buka Repository
-
-Pertama, buka repository di GitHub tempat Anda ingin menambahkan wiki. Pastikan Anda memiliki akses dan izin yang cukup untuk melakukan perubahan di repository tersebut.
-
-### 2. Pilih Tab "Wiki"
-
-Di halaman repository GitHub, klik tab "Wiki" di bagian atas halaman.
-
-### 3. Mulai Wiki Baru
-
-Jika wiki belum ada, Anda akan melihat opsi untuk "Create the first page". Klik tautan tersebut untuk mulai membuat halaman pertama wiki.
-
-### 4. Tulis Konten Wiki
-
-Pada halaman pembuatan wiki, Anda akan melihat editor yang mirip dengan Markdown (format penulisan sederhana untuk formatting teks). Gunakan editor ini untuk menulis konten wiki Anda. Anda dapat menggunakan sintaks Markdown untuk menambahkan judul, daftar, gambar, dan banyak lagi.
-
-Contoh penulisan sederhana menggunakan Markdown:
-```markdown
-# Halaman Wiki Saya
-
-Ini adalah paragraf pertama dalam wiki saya.
-
-## Bagian 1
-
-- Item 1
-- Item 2
-
-![Gambar](url_gambar.jpg)
+### Konfigurasi Awal
+Setelah menginstal Git, langkah pertama adalah mengonfigurasi informasi pengguna:
+```bash
+git config --global user.name "aime jeslyn"
+git config --global user.email jeslyns62@gmail.com
+git config --list
+git config --global init.defaultBranch main
 ```
 
-### 5. Simpan Perubahan
+### Membuat Repository
+Untuk membuat repositori baru:
+```bash
+git init nama-directory  # Inisialisasi repositori di dalam direktori
+git init .               # Inisialisasi repositori di direktori saat ini
+```
 
-Setelah menulis konten wiki, gulir ke bawah dan Anda akan melihat tombol "Save Page" atau "Save changes". Klik tombol tersebut untuk menyimpan perubahan Anda.
+### Pengaturan `.gitignore`
+File `.gitignore` digunakan untuk mengabaikan file atau direktori tertentu dalam Git.
 
-### 6. Tambahkan Halaman Baru (Opsional)
+### Melihat Status dan Riwayat
+Periksa status dan riwayat perubahan:
+```bash
+git status           # Melihat status file dalam repositori
+git log              # Melihat riwayat commit
+git log --oneline    # Melihat riwayat commit dalam format satu baris
+git log index.html   # Melihat riwayat commit untuk file tertentu
+git log --author='aime jeslyn'  # Melihat riwayat commit oleh penulis tertentu
+```
 
-Anda juga dapat menambahkan halaman baru dengan mengklik tombol "New Page" di bagian atas wiki. Beri judul pada halaman baru Anda dan tulis kontennya seperti langkah 4 di atas.
+### Perbandingan Kode
+Melihat perbedaan antara kode saat ini dan yang sudah dikommit:
+```bash
+git diff index.html          # Perbedaan antara working directory dan staging area
+git diff <commit1> <commit2> # Perbedaan antara dua commit
+```
 
-### 7. Edit dan Kelola Wiki
+### Menambahkan Perubahan ke Staging Area
+Menambahkan perubahan ke staging area sebelum melakukan commit:
+```bash
+git add .            # Menambahkan semua file yang berubah
+git add index.html   # Menambahkan file tertentu
+git add index.html style.css app.js  # Menambahkan beberapa file
+```
 
-Setelah wiki dibuat, Anda dapat kembali ke tab "Wiki" di repository kapan pun untuk melihat, mengedit, atau menambahkan halaman baru. Gunakan tombol "Edit" di setiap halaman untuk memodifikasi konten wiki.
+### Membatalkan Perubahan Sebelum Stage
+Membatalkan perubahan sebelum ditambahkan ke staging area:
+```bash
+git checkout <file>    # Mengembalikan file dari working directory ke kondisi terakhir di staging area
+git reset              # Membatalkan perubahan di staging area
+git revert -n <commit> # Membuat revert untuk commit tertentu
+```
 
-### 8. Berbagi Wiki
+### Penggunaan Branch
+Mengelola branch untuk pengembangan yang terpisah:
+```bash
+git branch <nama branch>      # Membuat branch baru
+git checkout <nama branch>    # Pindah ke branch lain
+git branch -d <nama branch>   # Menghapus branch
+```
 
-Wiki GitHub dapat diakses secara publik oleh pengguna GitHub lainnya, tergantung pada pengaturan privasi repository. Bagikan URL wiki (biasanya `https://github.com/username/repository/wiki`) kepada mereka yang ingin mengaksesnya.
+### Langkah-langkah Umum
+Langkah-langkah umum dalam menggunakan Git:
+```bash
+git init .                   # Inisialisasi repositori dalam direktori saat ini
+git add .                    # Menambahkan semua perubahan ke staging area
+git commit -m "comment"      # Melakukan commit dengan pesan komit
+```
 
-### Catatan:
-- Pastikan untuk menyimpan perubahan secara teratur saat membuat atau mengedit halaman wiki.
-- GitHub menggunakan format Markdown untuk menulis wiki, jadi Anda dapat merujuk ke [panduan Markdown GitHub](https://guides.github.com/features/mastering-markdown/) untuk mempelajari lebih lanjut tentang sintaks Markdown yang dapat digunakan dalam wiki.
