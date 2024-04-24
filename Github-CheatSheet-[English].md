@@ -15,7 +15,9 @@ To move a file from the "staged" state to the "committed" state, you use the `gi
 ### 3. Committed
 The "committed" state occurs when changes to a file have been committed to the Git repository. Committed files become part of the version history.
 
-![Git States](https://i.imgur.com/WILnYR6.png)
+![Uploading image.png…]()
+
+source images: https://medium.com/@lucasmaurer/git-gud-the-working-tree-staging-area-and-local-repo-a1f0f4822018
 
 ### Initial Configuration
 After installing Git, the first step is to configure your user information:
