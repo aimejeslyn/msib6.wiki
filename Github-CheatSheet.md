@@ -12,7 +12,8 @@ Langkah untuk memindahkan file dari kondisi "staged" ke "committed" adalah denga
 ### 3. Committed (Terkomit)
 Kondisi "committed" terjadi ketika perubahan pada file telah dicommit ke dalam repositori Git. File-file yang telah dicommit menjadi bagian dari riwayat versi.
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40lucasmaurer%2Fgit-gud-the-working-tree-staging-area-and-local-repo-a1f0f4822018&psig=AOvVaw1RFOINFN30ORqE9Xi5Gaul&ust=1714052342084000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiVuNr82oUDFQAAAAAdAAAAABAE 
+![image](https://github.com/aimejeslyn/msib6/assets/91269730/0b21b1db-8714-4bce-8fe7-187d4ede8022)
+source: https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40lucasmaurer%2Fgit-gud-the-working-tree-staging-area-and-local-repo-a1f0f4822018&psig=AOvVaw1RFOINFN30ORqE9Xi5Gaul&ust=1714052342084000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIiVuNr82oUDFQAAAAAdAAAAABAE
 
 Dengan demikian, perubahan pada file melewati tiga tahapan utama dalam siklus Git: dari "modified" ke "staged" dengan perintah `git add`, dan dari "staged" ke "committed" dengan perintah `git commit`.
 
